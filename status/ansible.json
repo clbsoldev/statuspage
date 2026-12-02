@@ -28,9 +28,16 @@
       "status": "OK",
       "output": "SSH OK",
       "last_update": "2026-10-21T22:35:51.478998Z"
+    },
+    "ansible:Linux Kernel Version": {
+      "host": "ansible",
+      "service": "Linux Kernel Version",
+      "status": "WARNING",
+      "output": "OCSP - WARNING - Reboot required. Running kernel 6.12.115 rpt-rpi-v8 is too old, newest kernel on disk is 6.12.119 rpt-rpi-v8",
+      "last_update": "2026-12-02T12:00:53.985467Z"
     }
   },
-  "overall_status": "operational",
+  "overall_status": "impaired",
   "display_name": "Ansible Control Node",
   "is_group": false
 }
