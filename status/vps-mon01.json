@@ -19,8 +19,8 @@
       "host": "vps-mon01",
       "service": "Heartbeat",
       "status": "OK",
-      "output": "Heartbeat: no check-in for 5m",
-      "last_update": "2026-12-04T11:50:45.898011Z"
+      "output": "Heartbeat OK from cron-job.org",
+      "last_update": "2026-12-04T11:51:49.115363Z"
     },
     "vps-mon01:HTTP": {
       "host": "vps-mon01",
