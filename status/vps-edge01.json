@@ -32,9 +32,9 @@
     "vps-edge01:SSH": {
       "host": "vps-edge01",
       "service": "SSH",
-      "status": "pending",
-      "output": "Warte auf Daten...",
-      "last_update": null
+      "status": "OK",
+      "output": "SSH service is down on vps-edge01",
+      "last_update": "2026-12-04T11:50:28.396169Z"
     },
     "vps-edge01:SSL Certificate": {
       "host": "vps-edge01",
