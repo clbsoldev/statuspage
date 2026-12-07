@@ -32,12 +32,12 @@
     "ansible:Linux Kernel Version": {
       "host": "ansible",
       "service": "Linux Kernel Version",
-      "status": "WARNING",
-      "output": "OCSP - WARNING - Reboot required. Running kernel 6.12.115 rpt-rpi-v8 is too old, newest kernel on disk is 6.12.119 rpt-rpi-v8",
-      "last_update": "2026-12-02T12:00:53.985467Z"
+      "status": "OK",
+      "output": "OCSP - OK - Running kernel 6.12.119 rpt-rpi-v8 is most recent on disk kernel",
+      "last_update": "2026-12-07T23:00:52.105420Z"
     }
   },
-  "overall_status": "impaired",
+  "overall_status": "operational",
   "display_name": "Ansible Control Node",
   "is_group": false
 }
