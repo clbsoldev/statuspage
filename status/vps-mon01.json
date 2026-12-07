@@ -46,12 +46,12 @@
     "vps-mon01:Uptime": {
       "host": "vps-mon01",
       "service": "Uptime",
-      "status": "OK",
-      "output": "OK: Linux vps-mon01 6.12.118+deb13-cloud-amd64 - up  22:27:19 up 2 days, 3 min,  0 users,  load average: 0.00, 0.02, 0.01",
-      "last_update": "2026-11-25T21:27:32.876012Z"
+      "status": "CRITICAL",
+      "output": "CRITICAL: Linux vps-mon01 6.12.121+deb13-cloud-amd64 - up 6 minutes",
+      "last_update": "2026-12-07T22:30:34.509715Z"
     }
   },
-  "overall_status": "operational",
+  "overall_status": "critical",
   "display_name": "Monitoring Server",
   "is_group": false
 }
