@@ -18,9 +18,9 @@
     "vps-edge01:Nginx Service": {
       "host": "vps-edge01",
       "service": "Nginx Service",
-      "status": "CRITICAL",
+      "status": "OK",
       "output": "Nginx: Service is down",
-      "last_update": "2026-12-10T05:49:56.639314Z"
+      "last_update": "2026-12-10T07:34:06.982700Z"
     },
     "vps-edge01:Nginx Statistics": {
       "host": "vps-edge01",
