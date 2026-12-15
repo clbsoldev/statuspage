@@ -4,9 +4,9 @@
     "hau-app01:Host": {
       "host": "hau-app01",
       "service": "Host",
-      "status": "OK",
-      "output": "Linux: Zabbix agent is not available (or nodata for 30m)",
-      "last_update": "2026-11-10T12:41:40.687359Z"
+      "status": "CRITICAL",
+      "output": "Linux: Active checks are not available",
+      "last_update": "2026-12-15T12:14:09.988272Z"
     },
     "hau-app01:CPU Temperature": {
       "host": "hau-app01",
@@ -58,7 +58,7 @@
       "last_update": null
     }
   },
-  "overall_status": "operational",
+  "overall_status": "critical",
   "display_name": "Docker",
   "is_group": true
 }
