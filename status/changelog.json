@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-15T16:56:41Z",
+    "version": "Infrastructure Update",
+    "change_id": "CH26001215-1",
+    "title": "Automated Infrastructure Update",
+    "changes": [
+      "Host or group removed: hau-ntp01",
+      "Host or group removed: hau-log01",
+      "Host or group removed: Global Docker Hosts",
+      "Host or group removed: docker",
+      "Host or group removed: hau-apt01"
+    ]
+  },
+  {
     "date": "2026-10-12T11:08:09Z",
     "version": "Infrastructure Update",
     "change_id": "CH26001012-1",

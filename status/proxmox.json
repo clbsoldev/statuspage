@@ -28,62 +28,6 @@
       "status": "OK",
       "output": "SSH service is down on hau-hyp02",
       "last_update": "2026-12-14T05:52:06.888623Z"
-    },
-    "hau-hyp01:Host": {
-      "host": "hau-hyp01",
-      "service": "Host",
-      "status": "OK",
-      "output": "Linux: Active checks are not available",
-      "last_update": "2026-12-15T12:16:17.756030Z"
-    },
-    "hau-hyp01:CPU Usage": {
-      "host": "hau-hyp01",
-      "service": "CPU Usage",
-      "status": "pending",
-      "output": "Waiting for data...",
-      "last_update": null
-    },
-    "hau-hyp01:RAM Usage": {
-      "host": "hau-hyp01",
-      "service": "RAM Usage",
-      "status": "pending",
-      "output": "Waiting for data...",
-      "last_update": null
-    },
-    "hau-hyp01:SSH": {
-      "host": "hau-hyp01",
-      "service": "SSH",
-      "status": "OK",
-      "output": "SSH service is down on hau-hyp01",
-      "last_update": "2026-12-14T05:51:53.078386Z"
-    },
-    "hau-hyp03:Host": {
-      "host": "hau-hyp03",
-      "service": "Host",
-      "status": "OK",
-      "output": "Linux: Active checks are not available",
-      "last_update": "2026-12-15T12:16:02.138215Z"
-    },
-    "hau-hyp03:CPU Usage": {
-      "host": "hau-hyp03",
-      "service": "CPU Usage",
-      "status": "pending",
-      "output": "Waiting for data...",
-      "last_update": null
-    },
-    "hau-hyp03:RAM Usage": {
-      "host": "hau-hyp03",
-      "service": "RAM Usage",
-      "status": "pending",
-      "output": "Waiting for data...",
-      "last_update": null
-    },
-    "hau-hyp03:SSH": {
-      "host": "hau-hyp03",
-      "service": "SSH",
-      "status": "OK",
-      "output": "SSH service is down on hau-hyp03",
-      "last_update": "2026-11-02T08:25:56.837269Z"
     }
   },
   "overall_status": "operational",
