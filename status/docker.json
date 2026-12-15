@@ -4,9 +4,9 @@
     "hau-app01:Host": {
       "host": "hau-app01",
       "service": "Host",
-      "status": "CRITICAL",
+      "status": "OK",
       "output": "Linux: Active checks are not available",
-      "last_update": "2026-12-15T12:14:09.988272Z"
+      "last_update": "2026-12-15T12:15:09.228454Z"
     },
     "hau-app01:CPU Temperature": {
       "host": "hau-app01",
@@ -58,7 +58,7 @@
       "last_update": null
     }
   },
-  "overall_status": "critical",
+  "overall_status": "operational",
   "display_name": "Docker",
   "is_group": true
 }
