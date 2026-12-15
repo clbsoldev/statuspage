@@ -5,7 +5,7 @@
   },
   "display_order": ["standalone", "docker", "Global Docker Hosts", "proxmox"],
   "hosts": [
-                                                                                                                                                  {
+                                                                            {
       "id": "n8n",
       "display_name": "n8n",
       "group": "standalone",
@@ -47,72 +47,17 @@
       "display_group": "infra_global",
       "assignee": "strfl89",
       "services": [{"name": "HTTPS", "impact": "critical"}, {"name": "Nginx Service", "impact": "critical"}, {"name": "Nginx Statistics", "impact": "major"}, {"name": "SSH", "impact": "minor"}, {"name": "SSL Certificate", "impact": "critical"}, {"name": "WireGuard Flohnetzwerk", "impact": "major"}]
-    },        {
-      "id": "hau-hyp01",
-      "display_name": "hau-hyp01",
-      "group": "proxmox",
-      "display_group": "infra_hau",
-      "assignee": "strfl89",
-      "services": [{"name": "CPU Usage", "impact": "critical"}, {"name": "RAM Usage", "impact": "critical"}, {"name": "SSH", "impact": "major"}]
-    },        {
-      "id": "hau-hyp03",
-      "display_name": "hau-hyp03",
-      "group": "proxmox",
-      "display_group": "infra_hau",
-      "assignee": "strfl89",
-      "services": [{"name": "CPU Usage", "impact": "critical"}, {"name": "RAM Usage", "impact": "critical"}, {"name": "SSH", "impact": "major"}]
-    },        {
-      "id": "hau-app01",
-      "display_name": "hau-app01",
-      "group": "docker",
-      "display_group": "infra_hau",
-      "assignee": "strfl89",
-      "services": [{"name": "CPU Temperature", "impact": "critical"}, {"name": "CPU Usage", "impact": "critical"}, {"name": "Disk", "impact": "critical"}, {"name": "Docker", "impact": "critical"}, {"name": "GitHub Actions Runner", "impact": "major"}, {"name": "RAM Usage", "impact": "critical"}, {"name": "SSH", "impact": "major"}]
-    },        {
-      "id": "oci-fra-app01",
-      "display_name": "oci-fra-app01",
-      "group": "Global Docker Hosts",
-      "display_group": "infra_global",
-      "assignee": "strfl89",
-      "services": [{"name": "CPU Usage", "impact": "critical"}, {"name": "Disk", "impact": "critical"}, {"name": "Docker", "impact": "critical"}, {"name": "GitHub Actions Runner", "impact": "major"}, {"name": "RAM Usage", "impact": "critical"}, {"name": "SSH", "impact": "major"}]
-    },        {
-      "id": "hau-apt01",
-      "display_name": "apt-cacher-ng",
-      "group": "standalone",
-      "display_group": "infra_hau",
-      "assignee": "strfl89",
-      "services": [{"name": "HTTP", "impact": "critical"}]
-    },        {
-      "id": "hau-log01",
-      "display_name": "hau-log01",
-      "group": "standalone",
-      "display_group": "infra_hau",
-      "assignee": "strfl89",
-      "services": [{"name": "ICMP", "impact": "major"}, {"name": "Uptime", "impact": "minor"}]
-    },        {
-      "id": "hau-ntp01",
-      "display_name": "hau-ntp01",
-      "group": "standalone",
-      "display_group": "infra_hau",
-      "assignee": "strfl89",
-      "services": [{"name": "NTP: Service status", "impact": "critical"}]
     }      ],
   "groups": [
-                                                                                                                                                                                                                                                                                        {
+                                                                                                                                            {
       "id": "standalone",
       "name": "Standalone"
     },        {
       "id": "proxmox",
       "name": "Proxmox"
-    },        {
-      "id": "docker",
-      "name": "Docker"
-    },        {
-      "id": "Global Docker Hosts",
-      "name": "Global Docker Hosts"
     }      ],
   "display_groups": [
-                                                                                                                                                                                                                                                                                                                        {
+                                                                                                                                                                                                        {
       "id": "infra_global",
       "name": "Infrastructure - Global"
     },            {
