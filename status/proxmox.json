@@ -34,7 +34,7 @@
       "service": "Host",
       "status": "OK",
       "output": "Linux: Active checks are not available",
-      "last_update": "2026-11-09T20:24:19.458438Z"
+      "last_update": "2026-12-15T12:16:17.756030Z"
     },
     "hau-hyp01:CPU Usage": {
       "host": "hau-hyp01",
