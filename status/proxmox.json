@@ -5,8 +5,8 @@
       "host": "hau-hyp02",
       "service": "Host",
       "status": "OK",
-      "output": "Linux: Zabbix agent is not available (or nodata for 30m)",
-      "last_update": "2026-12-14T05:53:05.491479Z"
+      "output": "Linux: Active checks are not available",
+      "last_update": "2026-12-15T12:15:44.100290Z"
     },
     "hau-hyp02:CPU Usage": {
       "host": "hau-hyp02",
