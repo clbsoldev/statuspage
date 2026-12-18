@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-18T16:42:20Z",
+    "version": "Infrastructure Update",
+    "change_id": "CH26001218-1",
+    "title": "Automated Infrastructure Update",
+    "changes": [
+      "New host/group added: apt-cacher-ng (hau-apt01)",
+      "New host/group added: hau-log01 (hau-log01)",
+      "New host/group added: hau-ntp01 (hau-ntp01)",
+      "New host/group added: hau-app01 (docker)",
+      "New host/group added: oci-fra-app01 (Global Docker Hosts)",
+      "New host/group added: hau-pdu01 (hau-pdu01)"
+    ]
+  },
+  {
     "date": "2026-12-15T16:56:41Z",
     "version": "Infrastructure Update",
     "change_id": "CH26001215-1",

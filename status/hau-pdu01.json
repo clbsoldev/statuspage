@@ -1,0 +1,29 @@
+{
+  "id": "hau-pdu01",
+  "entries": {
+    "hau-pdu01:Host": {
+      "host": "hau-pdu01",
+      "service": "Host",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    },
+    "hau-pdu01:ICMP": {
+      "host": "hau-pdu01",
+      "service": "ICMP",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    },
+    "hau-pdu01:Uptime": {
+      "host": "hau-pdu01",
+      "service": "Uptime",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    }
+  },
+  "overall_status": "pending",
+  "display_name": "hau-pdu01",
+  "is_group": false
+}

@@ -28,6 +28,62 @@
       "status": "OK",
       "output": "SSH service is down on hau-hyp02",
       "last_update": "2026-12-14T05:52:06.888623Z"
+    },
+    "hau-hyp01:Host": {
+      "host": "hau-hyp01",
+      "service": "Host",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    },
+    "hau-hyp01:CPU Usage": {
+      "host": "hau-hyp01",
+      "service": "CPU Usage",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    },
+    "hau-hyp01:RAM Usage": {
+      "host": "hau-hyp01",
+      "service": "RAM Usage",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    },
+    "hau-hyp01:SSH": {
+      "host": "hau-hyp01",
+      "service": "SSH",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    },
+    "hau-hyp03:Host": {
+      "host": "hau-hyp03",
+      "service": "Host",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    },
+    "hau-hyp03:CPU Usage": {
+      "host": "hau-hyp03",
+      "service": "CPU Usage",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    },
+    "hau-hyp03:RAM Usage": {
+      "host": "hau-hyp03",
+      "service": "RAM Usage",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    },
+    "hau-hyp03:SSH": {
+      "host": "hau-hyp03",
+      "service": "SSH",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
     }
   },
   "overall_status": "operational",

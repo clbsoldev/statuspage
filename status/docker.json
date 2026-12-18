@@ -1,0 +1,64 @@
+{
+  "id": "docker",
+  "entries": {
+    "hau-app01:Host": {
+      "host": "hau-app01",
+      "service": "Host",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    },
+    "hau-app01:CPU Temperature": {
+      "host": "hau-app01",
+      "service": "CPU Temperature",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    },
+    "hau-app01:CPU Usage": {
+      "host": "hau-app01",
+      "service": "CPU Usage",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    },
+    "hau-app01:Disk": {
+      "host": "hau-app01",
+      "service": "Disk",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    },
+    "hau-app01:Docker": {
+      "host": "hau-app01",
+      "service": "Docker",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    },
+    "hau-app01:GitHub Actions Runner": {
+      "host": "hau-app01",
+      "service": "GitHub Actions Runner",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    },
+    "hau-app01:RAM Usage": {
+      "host": "hau-app01",
+      "service": "RAM Usage",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    },
+    "hau-app01:SSH": {
+      "host": "hau-app01",
+      "service": "SSH",
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
+    }
+  },
+  "overall_status": "pending",
+  "display_name": "Docker",
+  "is_group": true
+}
