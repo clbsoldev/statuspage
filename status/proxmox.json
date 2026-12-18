@@ -25,9 +25,9 @@
     "hau-hyp02:SSH": {
       "host": "hau-hyp02",
       "service": "SSH",
-      "status": "OK",
+      "status": "CRITICAL",
       "output": "SSH service is down on hau-hyp02",
-      "last_update": "2026-12-14T05:52:06.888623Z"
+      "last_update": "2026-12-18T21:11:01.534746Z"
     },
     "hau-hyp01:Host": {
       "host": "hau-hyp01",
@@ -86,7 +86,7 @@
       "last_update": null
     }
   },
-  "overall_status": "operational",
+  "overall_status": "impaired",
   "display_name": "Proxmox",
   "is_group": true
 }
