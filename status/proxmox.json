@@ -32,9 +32,9 @@
     "hau-hyp01:Host": {
       "host": "hau-hyp01",
       "service": "Host",
-      "status": "pending",
-      "output": "Waiting for data...",
-      "last_update": null
+      "status": "CRITICAL",
+      "output": "Linux: Active checks are not available",
+      "last_update": "2026-12-18T21:17:59.179307Z"
     },
     "hau-hyp01:CPU Usage": {
       "host": "hau-hyp01",
@@ -86,7 +86,7 @@
       "last_update": "2026-12-18T21:17:39.158520Z"
     }
   },
-  "overall_status": "impaired",
+  "overall_status": "critical",
   "display_name": "Proxmox",
   "is_group": true
 }
