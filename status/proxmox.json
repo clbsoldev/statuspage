@@ -81,9 +81,9 @@
     "hau-hyp03:SSH": {
       "host": "hau-hyp03",
       "service": "SSH",
-      "status": "pending",
-      "output": "Waiting for data...",
-      "last_update": null
+      "status": "CRITICAL",
+      "output": "SSH service is down on hau-hyp03",
+      "last_update": "2026-12-18T21:17:39.158520Z"
     }
   },
   "overall_status": "impaired",
