@@ -18,9 +18,9 @@
     "vps-edge01:Nginx Service": {
       "host": "vps-edge01",
       "service": "Nginx Service",
-      "status": "OK",
+      "status": "CRITICAL",
       "output": "Nginx: Service is down",
-      "last_update": "2026-12-10T07:34:06.982700Z"
+      "last_update": "2026-12-18T11:50:06.200317Z"
     },
     "vps-edge01:Nginx Statistics": {
       "host": "vps-edge01",
@@ -51,7 +51,7 @@
       "last_update": null
     }
   },
-  "overall_status": "operational",
+  "overall_status": "critical",
   "display_name": "Reverse Proxy",
   "is_group": false
 }
