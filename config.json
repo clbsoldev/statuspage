@@ -126,10 +126,10 @@
       "id": "infra_hau",
       "name": "Infrastructure - Hanau"
     },            {
-      "id": "pzs_hau",
-      "name": "PZS - Hanau"
-    },            {
       "id": "proxmox_hau",
       "name": "Proxmox Cluster - Hanau"
+    },            {
+      "id": "pzs_hau",
+      "name": "PZS - Hanau"
     }      ]
 }
