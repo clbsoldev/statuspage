@@ -1,12 +1,12 @@
 {
-  "id": "proxmox",
+  "id": "Proxmox Nodes",
   "entries": {
     "hau-hyp02:Host": {
       "host": "hau-hyp02",
       "service": "Host",
-      "status": "CRITICAL",
-      "output": "Linux: Zabbix agent is not available (or nodata for 30m)",
-      "last_update": "2026-12-18T21:38:37.536685Z"
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
     },
     "hau-hyp02:CPU Usage": {
       "host": "hau-hyp02",
@@ -25,16 +25,16 @@
     "hau-hyp02:SSH": {
       "host": "hau-hyp02",
       "service": "SSH",
-      "status": "CRITICAL",
-      "output": "SSH service is down on hau-hyp02",
-      "last_update": "2026-12-18T21:11:01.534746Z"
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
     },
     "hau-hyp01:Host": {
       "host": "hau-hyp01",
       "service": "Host",
-      "status": "CRITICAL",
-      "output": "Linux: Zabbix agent is not available (or nodata for 30m)",
-      "last_update": "2026-12-18T21:38:59.961095Z"
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
     },
     "hau-hyp01:CPU Usage": {
       "host": "hau-hyp01",
@@ -53,16 +53,16 @@
     "hau-hyp01:SSH": {
       "host": "hau-hyp01",
       "service": "SSH",
-      "status": "CRITICAL",
-      "output": "SSH service is down on hau-hyp01",
-      "last_update": "2026-12-18T21:12:03.144076Z"
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
     },
     "hau-hyp03:Host": {
       "host": "hau-hyp03",
       "service": "Host",
-      "status": "CRITICAL",
-      "output": "Linux: Zabbix agent is not available (or nodata for 30m)",
-      "last_update": "2026-12-18T21:38:11.037523Z"
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
     },
     "hau-hyp03:CPU Usage": {
       "host": "hau-hyp03",
@@ -81,12 +81,12 @@
     "hau-hyp03:SSH": {
       "host": "hau-hyp03",
       "service": "SSH",
-      "status": "CRITICAL",
-      "output": "SSH service is down on hau-hyp03",
-      "last_update": "2026-12-18T21:17:39.158520Z"
+      "status": "pending",
+      "output": "Waiting for data...",
+      "last_update": null
     }
   },
-  "overall_status": "critical",
-  "display_name": "Proxmox",
+  "overall_status": "pending",
+  "display_name": "Proxmox Nodes",
   "is_group": true
 }
