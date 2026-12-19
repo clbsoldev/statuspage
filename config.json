@@ -3,7 +3,7 @@
     "columns": 2,
     "refresh_interval_ms": 60000
   },
-  "display_order": ["standalone", "docker", "Global Docker Hosts", "proxmox"],
+  "display_order": ["standalone", "docker", "Global Docker Hosts", "Proxmox Nodes"],
   "hosts": [
                                                                                                                                                             {
       "id": "n8n",
@@ -29,8 +29,8 @@
     },        {
       "id": "hau-hyp02",
       "display_name": "hau-hyp02",
-      "group": "proxmox",
-      "display_group": "infra_hau",
+      "group": "Proxmox Nodes",
+      "display_group": "proxmox_hau",
       "assignee": "strfl89",
       "services": [{"name": "CPU Usage", "impact": "critical"}, {"name": "RAM Usage", "impact": "critical"}, {"name": "SSH", "impact": "major"}]
     },        {
@@ -71,15 +71,15 @@
     },        {
       "id": "hau-hyp01",
       "display_name": "hau-hyp01",
-      "group": "proxmox",
-      "display_group": "infra_hau",
+      "group": "Proxmox Nodes",
+      "display_group": "proxmox_hau",
       "assignee": "strfl89",
       "services": [{"name": "CPU Usage", "impact": "critical"}, {"name": "RAM Usage", "impact": "critical"}, {"name": "SSH", "impact": "major"}]
     },        {
       "id": "hau-hyp03",
       "display_name": "hau-hyp03",
-      "group": "proxmox",
-      "display_group": "infra_hau",
+      "group": "Proxmox Nodes",
+      "display_group": "proxmox_hau",
       "assignee": "strfl89",
       "services": [{"name": "CPU Usage", "impact": "critical"}, {"name": "RAM Usage", "impact": "critical"}, {"name": "SSH", "impact": "major"}]
     },        {
@@ -100,7 +100,7 @@
       "id": "hau-pdu01",
       "display_name": "hau-pdu01",
       "group": "standalone",
-      "display_group": "",
+      "display_group": "proxmox_hau",
       "assignee": "strfl89",
       "services": [{"name": "ICMP", "impact": "major"}, {"name": "Uptime", "impact": "minor"}]
     }      ],
@@ -109,8 +109,8 @@
       "id": "standalone",
       "name": "Standalone"
     },        {
-      "id": "proxmox",
-      "name": "Proxmox"
+      "id": "Proxmox Nodes",
+      "name": "Proxmox Nodes"
     },        {
       "id": "docker",
       "name": "Docker"
@@ -119,7 +119,7 @@
       "name": "Global Docker Hosts"
     }      ],
   "display_groups": [
-                                                                                                                                                                                                                                                                                                                                        {
+                                                                                                                                                                                                                                                                                                                                                                {
       "id": "infra_global",
       "name": "Infrastructure - Global"
     },            {
@@ -128,5 +128,8 @@
     },            {
       "id": "pzs_hau",
       "name": "PZS - Hanau"
+    },            {
+      "id": "proxmox_hau",
+      "name": "Proxmox Cluster - Hanau"
     }      ]
 }
