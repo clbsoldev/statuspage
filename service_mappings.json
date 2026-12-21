@@ -7,6 +7,8 @@
     "expires on": "SSL Certificate",
     "Get stub status page": "Nginx Service",
     "Heartbeat": "Heartbeat",
+    "HTTPS+service": "HTTPS",
+    "HTTP+service": "HTTP",
     "memory+utilization": "RAM Usage",
     "n8n+Health": "Health",
     "n8n+Workflows": "Workflows",
