@@ -32,12 +32,12 @@
     "n8n:Workflows": {
       "host": "n8n",
       "service": "Workflows",
-      "status": "CRITICAL",
+      "status": "OK",
       "output": "n8n: Workflows execution failures are critical",
-      "last_update": "2026-12-21T17:26:51.822661Z"
+      "last_update": "2026-12-21T17:55:51.692592Z"
     }
   },
-  "overall_status": "impaired",
+  "overall_status": "operational",
   "display_name": "n8n",
   "is_group": false
 }
