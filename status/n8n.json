@@ -11,9 +11,9 @@
     "n8n:Health": {
       "host": "n8n",
       "service": "Health",
-      "status": "OK",
+      "status": "CRITICAL",
       "output": "n8n: Health-Check liefert seit 15m keine Daten (Instance evtl. nicht erreichbar)",
-      "last_update": "2026-12-10T07:33:47.605205Z"
+      "last_update": "2026-12-21T14:00:55.987173Z"
     },
     "n8n:HTTPS": {
       "host": "n8n",
@@ -37,7 +37,7 @@
       "last_update": "2026-12-15T13:15:51.379237Z"
     }
   },
-  "overall_status": "operational",
+  "overall_status": "critical",
   "display_name": "n8n",
   "is_group": false
 }
