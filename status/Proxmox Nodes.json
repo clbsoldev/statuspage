@@ -60,9 +60,9 @@
     "hau-hyp03:Host": {
       "host": "hau-hyp03",
       "service": "Host",
-      "status": "CRITICAL",
-      "output": "Linux: Zabbix agent is not available (or nodata for 30m)",
-      "last_update": "2026-12-18T21:38:11.037523Z"
+      "status": "OK",
+      "output": "Linux: Active checks are not available",
+      "last_update": "2026-12-21T17:00:50.471454Z"
     },
     "hau-hyp03:CPU Usage": {
       "host": "hau-hyp03",
